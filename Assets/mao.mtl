@@ -1,0 +1,24 @@
+newmtl mao_luva
+Kd 0.07 0.07 0.08
+Ka 0 0 0
+Ks 0.05 0.05 0.05
+Ns 10
+
+newmtl mao_nos
+Kd 0.12 0.12 0.13
+Ka 0 0 0
+Ks 0.05 0.05 0.05
+Ns 10
+
+newmtl mao_punho
+Kd 0.15 0.15 0.17
+Ka 0 0 0
+Ks 0.05 0.05 0.05
+Ns 10
+
+newmtl mao_manga
+Kd 0.2 0.23 0.26
+Ka 0 0 0
+Ks 0.05 0.05 0.05
+Ns 10
+
