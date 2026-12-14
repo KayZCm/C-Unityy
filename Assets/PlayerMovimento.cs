@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class PlayerMovimento : MonoBehaviour
 {
-    public float velocidade = 5f;
+    public float velocidade;
     public float gravidade = -9.81f;
     public float alturaPulo = 2f; 
     float velocidadeQueda;
