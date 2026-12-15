@@ -8,7 +8,7 @@ public class TrocarArma : MonoBehaviour
     public GameObject faca;
     public GameObject arma;
     private bool facaNaMao = false;
-    public float velocidadeArma = 3f;
+    public float velocidadeArma = 4f;
     public float velocidadeFaca = 5f;
 
     void Update()

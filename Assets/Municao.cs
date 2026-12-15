@@ -9,11 +9,13 @@ public class Municao : MonoBehaviour
     public int tamanhoPente = 12;
     public float tempoRecarga = 1.5f;
     public GameObject maoEsquerda;
-
+    public AudioClip somRecarga;
+    public AudioSource fonteSom;
     int balasAtuais;
     int balasRecarregadas;
     float fimRecarga;
     bool recarregando;
+    public bool PenteVazio => balasAtuais <= 0;
 
     public bool Recarregando => recarregando;
 
@@ -61,6 +63,8 @@ public class Municao : MonoBehaviour
             recarregando = true;
             fimRecarga = Time.time + tempoRecarga;
             maoEsquerda.SetActive(false);
+            fonteSom.pitch = 1f;
+            fonteSom.PlayOneShot(somRecarga);
         }
     }
 

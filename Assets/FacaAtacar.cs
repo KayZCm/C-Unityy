@@ -10,6 +10,9 @@ public class FacaAtacar : MonoBehaviour
     public float velocidadeRetorno = 8f;
     public Transform faca;
     Vector3 posicaoInicial;
+    public AudioClip somAtaque;
+    public AudioSource fonteSom;
+
 
     void Start()
     {
@@ -22,6 +25,8 @@ public class FacaAtacar : MonoBehaviour
         {
             proximoAtaque = Time.time + intervaloAtaque;
             faca.localPosition = posicaoInicial + new Vector3(0, 0, forcaGolpe);
+            fonteSom.pitch = Random.Range(0.95f, 1.05f);
+            fonteSom.PlayOneShot(somAtaque);
             Corte();
         }
         faca.localPosition = Vector3.Lerp(faca.localPosition, posicaoInicial, velocidadeRetorno * Time.deltaTime);
